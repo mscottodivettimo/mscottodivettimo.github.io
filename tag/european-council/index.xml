@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>European Council | Michele Scotto di Vettimo</title>
+    <link>https://michelescottodivettimo.eu/tag/european-council/</link>
+      <atom:link href="https://michelescottodivettimo.eu/tag/european-council/index.xml" rel="self" type="application/rss+xml" />
+    <description>European Council</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://michelescottodivettimo.eu/images/icon_hua2ec155b4296a9c9791d015323e16eb5_11927_512x512_fill_lanczos_center_3.png</url>
+      <title>European Council</title>
+      <link>https://michelescottodivettimo.eu/tag/european-council/</link>
+    </image>
+    
+    <item>
+      <title>EUCO Dataset and Corpus</title>
+      <link>https://michelescottodivettimo.eu/project/euco/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://michelescottodivettimo.eu/project/euco/</guid>
+      <description>&lt;p&gt;This page is a work-in-progress. It will host the dataset and corpus of national leaders&amp;rsquo; statements at European Council meetings built in the context of a project funded by the Leverhulme Trust Fellowship.&lt;/p&gt;
+&lt;iframe width=&#34;100%&#34; height=&#34;850&#34; name=&#34;iframe&#34; style=&#34;border:none;&#34; allowfullscreen loading=&#34;lazy&#34; src=&#34;https://michelescottodivettimo.shinyapps.io/euco-dashboard/&#34;&gt;&lt;/iframe&gt;
+&lt;p&gt;&lt;em&gt;The dashboard is updated with data collected up to December 2026.&lt;/em&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>EUCO Statements Database: A new resource on leaders&#39; communication during European Council summits</title>
+      <link>https://michelescottodivettimo.eu/publication/2026_euco_statements/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://michelescottodivettimo.eu/publication/2026_euco_statements/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Talking Heads: Communication and responsiveness at the European Council</title>
+      <link>https://michelescottodivettimo.eu/publication/2026_talking_heads/</link>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://michelescottodivettimo.eu/publication/2026_talking_heads/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
