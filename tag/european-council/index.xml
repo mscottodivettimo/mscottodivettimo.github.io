@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>European Council | Michele Scotto di Vettimo</title>
+    <link>https://michelescottodivettimo.eu/tag/european-council/</link>
+      <atom:link href="https://michelescottodivettimo.eu/tag/european-council/index.xml" rel="self" type="application/rss+xml" />
+    <description>European Council</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://michelescottodivettimo.eu/images/icon_hua2ec155b4296a9c9791d015323e16eb5_11927_512x512_fill_lanczos_center_3.png</url>
+      <title>European Council</title>
+      <link>https://michelescottodivettimo.eu/tag/european-council/</link>
+    </image>
+    
+    <item>
+      <title>EUCO Dataset and Corpus</title>
+      <link>https://michelescottodivettimo.eu/project/euco/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://michelescottodivettimo.eu/project/euco/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;NOTE: This page is a work in progress and the content currently shared is only preliminary.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The European Council is a pivotal actor in the politics of the European Union.
+Though it does not hold formal legislative powers, it has become unavoidable for many stages of the policy process, ensuring a continuous direct involvement of the national leaders in European policy-making.
+However, due to the seclusion of its sessions and the lack of public written proceedings, it is
+considered the most restricted negotiating venue of the European Union.
+Nonetheless, despite this high level of confidentiality, national leaders regularly engage with media during European Council summits.
+This project collects and systematises in machine-readable format the public communication by national leaders and other European Council participants during summit sessions.&lt;/p&gt;
+&lt;p&gt;In its current version (December 2026) the &lt;em&gt;EUCO Statements Database&lt;/em&gt; covers all the meetings from June 2009 to December 2026, and contains the transcriptions of 5,329 media interactions from 181 speakers.
+Transcriptions are automatically obtained from the audiovisual resources available on the Council&amp;rsquo;s &lt;a href=&#34;https://newsroom.consilium.europa.eu/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&lt;em&gt;Newsroom&lt;/em&gt; website&lt;/a&gt;, and their content is validated and annotated.
+The Database enables the use of text-as-data approaches on resources that have so far been available only in non-textual form.&lt;/p&gt;
+&lt;p&gt;The Database is organised in two components: a dataset of the audiovisual resources identified, with key variables, and an annotated corpus with the automated transcriptions of the resources in the dataset.
+The &lt;em&gt;dataset&lt;/em&gt; lists all resources identified on &lt;em&gt;Newsroom&lt;/em&gt;. For each resource, various variables record key metadata.
+The &lt;em&gt;corpus&lt;/em&gt; contains the transcriptions of each media interaction, with sentences with annotated speaker&amp;rsquo;s name.&lt;/p&gt;
+&lt;p&gt;The interactive dashboard below can be used to browse the textual resources collected, as well as additional information about European Council summits.
+It will be possible to download the data from a public repository as soon as the related publication is out.
+Additional information will be provided in the research note and on the dedicated section in the dashboard.&lt;/p&gt;
+&lt;iframe width=&#34;100%&#34; height=&#34;850&#34; name=&#34;iframe&#34; style=&#34;border:none;&#34; allowfullscreen loading=&#34;lazy&#34; src=&#34;https://michelescottodivettimo.shinyapps.io/euco-dashboard/&#34;&gt;&lt;/iframe&gt;
+&lt;p&gt;&lt;em&gt;The dashboard is updated with data collected up to December 2026.&lt;/em&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>EUCO Statements Database: A new resource on leaders&#39; communication during European Council summits</title>
+      <link>https://michelescottodivettimo.eu/publication/2026_euco_statements/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://michelescottodivettimo.eu/publication/2026_euco_statements/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Talking Heads: Communication and responsiveness at the European Council</title>
+      <link>https://michelescottodivettimo.eu/publication/2026_talking_heads/</link>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://michelescottodivettimo.eu/publication/2026_talking_heads/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
